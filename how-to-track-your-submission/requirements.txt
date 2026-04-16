@@ -1,0 +1,7 @@
+langchain
+langchain-openai
+langfuse>=3,<4
+pandas
+pydantic
+python-dotenv
+ulid-py
